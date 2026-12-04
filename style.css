@@ -489,6 +489,19 @@ section {
     transition: 0.4s;
 }
 
+.project-image:has(.victory-hobbies-preview) {
+    aspect-ratio: 2 / 1;
+    background: #171d36;
+}
+
+.project-image .victory-hobbies-preview {
+    object-fit: contain;
+}
+
+.project-card:hover .project-image .victory-hobbies-preview {
+    transform: none;
+}
+
 .project-image.image-missing {
     display: flex;
     align-items: center;
